@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог гаджетов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page" id="app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Лабораторная работа №5 · вариант 12</p>
+        <h1>Мои гаджеты</h1>
+        <p class="subtitle">Небольшой каталог устройств с сохранением изменений в браузере.</p>
+      </div>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span id="theme-label">Тёмная тема</span>
+      </button>
+    </header>
+
+    <section class="panel add-panel" aria-labelledby="form-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-number">01</p>
+          <h2 id="form-title">Новый гаджет</h2>
+        </div>
+        <p>Заполните данные, чтобы добавить устройство в каталог.</p>
+      </div>
+
+      <form id="gadget-form">
+        <label>
+          Название
+          <input id="gadget-name" name="name" type="text" maxlength="40" required autocomplete="off">
+        </label>
+        <label>
+          Категория
+          <input id="gadget-category" name="category" type="text" maxlength="30" required autocomplete="off">
+        </label>
+        <label class="wide-field">
+          Характеристики через запятую
+          <input id="gadget-specs" name="specs" type="text" maxlength="160" required autocomplete="off">
+        </label>
+        <button class="primary-button" type="submit">Добавить гаджет</button>
+      </form>
+      <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-heading">
+        <div>
+          <p class="section-number">02</p>
+          <h2 id="catalog-title">Каталог</h2>
+        </div>
+        <span class="counter" id="gadget-count">0 устройств</span>
+      </div>
+
+      <div class="toolbar" aria-label="Управление каталогом">
+        <button class="secondary-button" id="visibility-toggle" type="button">Скрыть список</button>
+        <button class="danger-button" id="remove-last" type="button">Удалить последний</button>
+      </div>
+
+      <div class="gadgets" id="gadget-list"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">＋</span>
+        <p>Каталог пока пуст</p>
+        <small>Добавьте первое устройство через форму выше</small>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
