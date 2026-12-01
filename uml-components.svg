@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="558" viewBox="0 0 1160 558" xml:lang="ru" role="img" aria-labelledby="diagram-title diagram-description">
+  <title id="diagram-title">Лабораторная №5 — Каталог гаджетов</title>
+  <desc id="diagram-description">Диаграмма компонентов UML. Скрипт проверяет поля, добавляет гаджет, сохраняет список и перерисовывает карточки. Скрипт читает список, тему и видимость из localStorage. Веб-сервера у лабы нет.</desc>
+  <defs>
+    <marker id="dependency-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1,1 L 8.5,5 L 1,9" fill="none" stroke="#58677d" stroke-width="1.25" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; fill: #202d42; }
+    .eyebrow { font-size: 15px; font-weight: 600; fill: #4c5d75; }
+    .heading { font-size: 38px; font-weight: 700; }
+    .group { font-size: 16px; font-weight: 700; fill: #42536e; }
+    .card-name { font-size: 20px; font-weight: 700; }
+    .file { font-family: Consolas, 'Courier New', monospace; font-size: 15px; fill: #415473; }
+    .details, .edge-label, .legend { font-size: 15px; fill: #47576d; }
+    .edge-label { paint-order: stroke fill; stroke: #ffffff; stroke-width: 3px; stroke-linejoin: round; }
+    .note-name { font-size: 17px; font-weight: 700; }
+    .note-body { font-size: 17px; }
+  </style>
+  <rect width="1160" height="558" fill="#ffffff"/>
+  <text x="36" y="41" class="eyebrow">Лабораторная №5 · Диаграмма компонентов UML</text>
+  <text x="36" y="91" class="heading">Каталог гаджетов</text>
+  <g>
+    <rect x="36" y="125" width="1088" height="233" rx="16" fill="#f6f8fc" stroke="#ced8e7"/>
+    <text x="60" y="157" class="group">Браузер</text>
+  </g>
+  <g>
+    <path d="M 428,266 L 314,266" stroke="#58677d" stroke-width="1.7" stroke-dasharray="5 4" fill="none" marker-end="url(#dependency-arrow)"/>
+    <text x="371.5" y="253" class="edge-label" text-anchor="middle">DOM</text>
+  </g>
+  <g>
+    <path d="M 716,266 L 831,266" stroke="#58677d" stroke-width="1.7" stroke-dasharray="5 4" fill="none" marker-end="url(#dependency-arrow)"/>
+    <text x="773" y="253" class="edge-label" text-anchor="middle">JSON списка</text>
+  </g>
+  <g>
+    <rect x="65" y="198" width="249" height="124" rx="11" fill="#ffffff" stroke="#abc6ee" stroke-width="1.4"/>
+    <g transform="translate(271 207)" fill="#ffffff" stroke="#1e478d" stroke-width="1.4">
+      <rect x="6" y="0" width="17" height="19" rx="1"/>
+      <rect x="2" y="4" width="8" height="4" rx="0.5"/>
+      <rect x="2" y="11" width="8" height="4" rx="0.5"/>
+    </g>
+    <text x="81" y="244" class="card-name">Страница каталога</text>
+    <text x="81" y="267" class="file">index.html · style.css</text>
+    <text x="81" y="295" class="details">Форма, карточки, кнопки</text>
+  </g>
+  <g>
+    <rect x="429" y="198" width="286" height="124" rx="11" fill="#ffffff" stroke="#c9bdea" stroke-width="1.4"/>
+    <g transform="translate(672 207)" fill="#ffffff" stroke="#45336f" stroke-width="1.4">
+      <rect x="6" y="0" width="17" height="19" rx="1"/>
+      <rect x="2" y="4" width="8" height="4" rx="0.5"/>
+      <rect x="2" y="11" width="8" height="4" rx="0.5"/>
+    </g>
+    <text x="445" y="244" class="card-name">Логика каталога</text>
+    <text x="445" y="267" class="file">script.js</text>
+    <text x="445" y="295" class="details">Проверка полей и отрисовка</text>
+  </g>
+  <g>
+    <rect x="831" y="198" width="262" height="124" rx="11" fill="#f0faf7" stroke="#a6d2c7" stroke-width="1.4"/>
+    <g transform="translate(1050 207)" fill="#f0faf7" stroke="#185d54" stroke-width="1.4">
+      <rect x="6" y="0" width="17" height="19" rx="1"/>
+      <rect x="2" y="4" width="8" height="4" rx="0.5"/>
+      <rect x="2" y="11" width="8" height="4" rx="0.5"/>
+    </g>
+    <text x="847" y="244" class="card-name">Хранилище браузера</text>
+    <text x="847" y="267" class="file">localStorage</text>
+    <text x="847" y="295" class="details">Список, тема, видимость</text>
+  </g>
+  <g>
+    <rect x="36" y="385" width="1088" height="106" rx="13" fill="#f3f6fb"/>
+    <text x="59" y="419" class="note-name">Добавление</text>
+    <text x="216" y="419" class="note-body">Скрипт проверяет поля, добавляет гаджет, сохраняет список и перерисовывает карточки.</text>
+    <text x="59" y="462" class="note-name">Перезагрузка</text>
+    <text x="216" y="462" class="note-body">Скрипт читает список, тему и видимость из localStorage. Веб-сервера у лабы нет.</text>
+  </g>
+  <path d="M 38,530 H 80" stroke="#58677d" stroke-width="1.7" stroke-dasharray="5 4" fill="none" marker-end="url(#dependency-arrow)"/>
+  <text x="92" y="535" class="legend">Пунктирная стрелка показывает, какой компонент использует другой.</text>
+</svg>
